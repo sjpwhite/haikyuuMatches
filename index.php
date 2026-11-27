@@ -3,10 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Haikyuu Matchup</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Haikyu!! Matchup</title>
+    <link rel="stylesheet" href="src/styles/main.css">
+    <link rel="stylesheet" href="src/styles/components.css">
 </head>
 <body>
-    
+    <?php include 'includes/header.php'; ?>
+    <main>
+        <?php include 'includes/side-bars.php'; ?>
+        <section id="mainContent">
+            <section id="introSection">
+                <div>
+                    <h2>Welcome to</h2>
+                    <h2 class="haikyuuFont">Haikyu!! Matchup</h2>
+                    
+                </div>
+                <div id="introParagraph">
+                    <p>Thanks for visiting the site! This is a project I've been working on for quite a while.</p>
+                    <p>The main aspect of this site is the match simulator, where you place haikyuu teams against eachother in a battle of volleyball!</p>
+                    <p>Use team & characters from the manga itself, or create your own with the custom builder tools!</p>
+                    <p>The buttons below will help you find your way.</p>
+                    <p>Have fun!</p>
+                </div>
+            </section>
+            <section id="sectorButtons">
+                <div class="sectorButton" id="characterDiv">
+                    <p>CHARACTERS<p>
+                    <div class="sectorImage">
+                        <img src="src/images/characterbanner.jpg">
+                    </div>
+                </div>
+                <div class="sectorButton" id="teamDiv">
+                    <p>TEAMS<p>
+                    <div class="sectorImage">
+                        <img src="src/images/teambanner.jpeg">
+                    </div>
+                </div>
+                <div class="sectorButton" id="matchDiv">
+                    <p>MATCHUP<p>
+                    <div class="sectorImage">
+                        <img src="src/images/matchbanner.jpg">
+                    </div>
+                </div>
+            </section>
+        </section>
+    </main>
+    <?php include 'includes/footer.php'; ?>
+    <script src="redirectScript.js"></script>
 </body>
 </html>

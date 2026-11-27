@@ -1,0 +1,110 @@
+/* STYLESHEET FOR LANDING PAGES OF /characters & /teams */
+
+
+/* -webkit-text-stroke: 2px darkorange; */
+
+#mainContent {
+    display: grid;
+    grid: 50px auto 80px repeat(3, 400px 100px) / auto 500px 100px 500px auto;
+}
+
+#mainContent h2 {
+    margin-top: 80px;
+    margin-bottom: 150px;
+    font-size: 150px;
+    -webkit-text-stroke: 2px darkorange; 
+    grid-area: 2 / 2 / 3 / 5;
+}
+
+#bothSet {
+    grid-area: 4 / 3 / 5 / 4;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 60px;
+    -webkit-text-stroke: 3px darkorange;
+    cursor: pointer;
+}
+
+#bothSet:hover {
+    opacity: 0.7;
+}
+
+.choiceContainer {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 5px #ef863d solid;
+    border-radius: 60px;
+    justify-self: center;
+    margin: 50px 0;
+    cursor: pointer;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 60px;
+    -webkit-text-stroke: 3px darkorange;
+}
+
+.choiceContainer:hover {
+    opacity: 0.7;
+}
+
+.choiceImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 55px;
+}
+
+.choiceImage img {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: -1;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#mainContent div p {
+    font-size: 80px;
+    z-index: 2;
+    position: relative;
+    width: fit-content;
+}
+
+#presetChar , #presetTeam {
+    grid-area: 4 / 2 / 5 / 3;
+}
+
+#customChar , #customTeam {
+    grid-area: 4 / 4 / 5 / 5;
+}
+
+#customChar p, #presetChar p, #customTeam p, #presetTeam p{
+    margin: -40px auto 0;
+}
+
+#builderChar, #builderTeam {
+    grid-area: 6 / 2 / 7 / 5;
+}
+
+#builderChar p {
+    margin: 60px 580px 0;
+}
+
+#builderTeam p , #infoTeam p{
+    margin: 355px auto 0;
+}
+
+#infoChar, #infoTeam {
+    grid-area: 8 / 2 / 9 / 5;
+}
+
+#infoChar p:nth-child(2) {
+    margin: 50px 60px 0;
+}
+
+#infoChar p:nth-child(3){
+    margin: 0px 297px 0;
+}

@@ -1,0 +1,104 @@
+/* STYLESHEET FOR INDEX PAGE */
+
+
+@font-face {
+    font-family: "Dimitri";
+    src: url("../fonts/DIMITRI_.TTF") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* COLOR PALETTE:
+
+
+#ef863d - orange
+#f49030 - lighter orange
+#f3f0ee - offwhite
+#3c3f4c - dark grey
+#35364a - light black
+
+
+*/
+
+
+#introSection {
+    margin-top: 70px;
+    grid-area: 1 / 2 / 2 / 3;
+    color: whitesmoke;
+    display: grid;
+}
+
+#introSection div h2 {
+    font-size: 50px;
+}
+
+#introSection div h2:nth-child(2) {
+    font-size: 60px;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+#introParagraph {
+    width: 63%;
+    justify-self: center;
+}
+
+#introParagraph p {
+    font-size: 23px;
+    text-align: start;
+    margin-top: 5px;
+}
+
+#introParagraph p:nth-child(5) {
+    font-size: 50px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+#sectorButtons {
+    display: grid;
+}
+
+.sectorButton {
+    position: relative;
+    width: 50%;
+    height: 250px;
+    border: 5px #ef863d solid;
+    border-radius: 60px;
+    justify-self: center;
+    margin: 50px 0;
+    cursor: pointer;
+}
+
+.sectorButton:hover {
+    opacity: calc(80%);
+}
+
+.sectorButton p {
+    position: relative;
+    z-index: 1;
+    width: fit-content;
+    margin: 210px auto 0;
+    font-size: 70px;
+    -webkit-text-stroke: 2px darkorange;
+    color: black;
+    font-family: "Dimitri";
+}
+
+.sectorButton img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50px;
+    display: block;
+}
+
+.sectorImage {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 55px;
+}

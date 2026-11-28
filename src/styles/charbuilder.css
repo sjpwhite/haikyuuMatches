@@ -1,0 +1,247 @@
+@font-face {
+    font-family: "Dimitri";
+    src: url("../fonts/DIMITRI_.TTF") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+#chartitle {
+    font-size: 150px;
+    font-family: 'Dimitri', sans-serif;
+    margin-bottom: 150px;
+    margin-top: 100px;
+    -webkit-text-stroke: 2px darkorange;
+}
+
+
+#buildContainer {
+    width: 100%;
+    height: 950px;
+    justify-self: center;
+    display: grid;
+    grid: auto 750px auto / 100px auto 100px;
+}
+
+#characterCard {
+    grid-area: 2 / 2 / 3 / 3;
+    border: 5px #EEEEEE solid;
+    border-radius: 25px;
+    display: grid;
+    grid: 150px 100px auto 100px / 75px 450px 1fr 1fr 150px;
+    overflow: hidden;
+    background-color: #EEEEEE;
+}
+
+#cardBanner {
+    grid-area: 1 / 1 / 2 / 6;
+    background-color: blue;
+    display: grid;
+}
+
+#cardBanner h1 {
+    font-size: 100px;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    -webkit-text-stroke: 2px black;
+    color: white;
+}
+
+#cardPhoto {
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+#previewHolder {
+    display: grid;
+    width: 100%;
+    height: 100%;
+}
+
+#imagePreview {
+    width: 80%;
+    height: 80%;
+    align-self: center;
+    justify-self: center;
+        border: 10px rgb(186, 186, 186) solid;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#charName {
+    grid-area: 2 / 2 / 3 / 3;
+    font-size: 20px;
+    height: 60%;
+    width: 60%;
+    justify-self: center;
+    position: relative;
+    top: 50%;
+    background: none;
+    border-bottom: 1px solid black;
+
+}
+
+#personalLabel {
+    grid-area: 2 / 3 / 3 / 4;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 50px;
+}
+
+#statsLabel {
+    grid-area: 2 / 4 / 3 / 5;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 50px;
+}
+
+#personalInputs {
+    width: 80%;
+    justify-self: center;
+    grid-area: 3 / 3 / 4 / 4;
+    display: grid;
+    grid: 1fr repeat(5, 2fr) 1fr / 1fr 3fr 3fr 1fr;
+    border: 5px black solid;
+    border-radius: 25px;
+}
+
+#personalInputs * {
+    align-self: center;
+}
+
+#personalInputs label {
+    font-size: 18px;
+}
+
+#genderWars {
+    grid-area: 2 / 3 / 3 / 4;
+    display: grid;
+    width: 100%;
+    height: 100%;
+    grid: 1fr 1fr 1fr / 13% 87%;
+}
+
+#personalInputs label:nth-child(1) {
+    grid-area: 2 / 2 / 3 / 3;
+}
+
+#personalInputs label:nth-child(3) {
+    grid-area: 3 / 2 / 4 / 3;
+}
+
+#personalInputs label:nth-child(5) {
+    grid-area: 4 / 2 / 5 / 3;
+}
+
+#personalInputs label:nth-child(7) {
+    width:min-content;
+    height: min-content;
+    grid-area: 5 / 3 / 6 / 4;
+    position: relative;
+    left: 74%;
+    top: 3%;
+    font-size: 18px;
+}
+
+#personalInputs label:nth-child(8) {
+    grid-area: 5 / 2 / 6 / 3;
+}
+
+#personalInputs label:nth-child(10) {
+    grid-area: 6 / 2 / 7 / 3;
+}
+
+#personalInputs input, #personalInputs select {
+    width: 100%;
+    height: 30%;
+    font-size: 16px;
+    background-color: white;
+}
+
+#personalInputs select:nth-child(4) {
+    grid-area: 3 / 3 / 4 / 4;
+    background-color: white;
+}
+
+#personalInputs input:nth-child(6) {
+    grid-area: 4 / 3 / 5 / 4;
+}
+
+#personalInputs input:nth-child(9) {
+    grid-area: 5 / 3 / 6 / 4;
+    width: 70%;
+}
+
+#personalInputs select:nth-child(11) {
+    grid-area: 6 / 3 / 7 / 4;
+    font-size: 15px;
+}
+
+#genderWars input {
+    width: 100%;
+    height: 100%;
+}
+
+#genderWars label {
+    font-size: 15px;
+}
+
+#statsInputs {
+    grid-area: 3 / 4 / 4 / 5;
+    display: grid;
+    border: 5px black solid;
+    border-radius: 25px;
+    width: 80%;
+    justify-self: center;
+    grid: repeat(10, auto) / 50% 50%;
+}
+
+#statsInputs * {
+    align-self: center;
+}
+
+#statsInputs input {
+    height: 70%;
+    width: 50%;
+}
+
+#submit, #random, #reset {
+    width: 50%;
+    height: 60%;
+    align-self: center;
+    justify-self: center;
+    grid-area: 4 / 3 / 5 / 4;
+    border: 3px lightsteelblue solid;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+#submit {
+    background-color: green;
+}
+
+#random {
+    background-color: orange;
+}
+
+#reset {
+    background-color: red;
+}
+
+.arrows {
+    filter: invert();
+    height: 50%;
+    width: 10%;
+    grid-area: 4 / 3 / 5 / 4;
+    position: relative;
+    cursor: pointer;
+}
+
+#leftArrow {
+    rotate: calc(180deg);
+    left: 12%;
+    top: 23%;
+}
+
+#rightArrow {
+    left: 77.5%;
+    top: 23%;
+}

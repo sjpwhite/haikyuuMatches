@@ -27,19 +27,19 @@
                 </div>
             </section>
             <section id="sectorButtons">
-                <div class="sectorButton" id="characterDiv">
+                <div data-url='/characters' class="sectorButton" id="characters">
                     <p>CHARACTERS<p>
                     <div class="sectorImage">
                         <img src="src/images/characterbanner.jpg">
                     </div>
                 </div>
-                <div class="sectorButton" id="teamDiv">
+                <div data-url='/teams' class="sectorButton" id="teams">
                     <p>TEAMS<p>
                     <div class="sectorImage">
                         <img src="src/images/teambanner.jpeg">
                     </div>
                 </div>
-                <div class="sectorButton" id="matchDiv">
+                <div data-url='/matches' class="sectorButton" id="matches">
                     <p>MATCHUP<p>
                     <div class="sectorImage">
                         <img src="src/images/matchbanner.jpg">
@@ -49,6 +49,12 @@
         </section>
     </main>
     <?php include 'includes/footer.php'; ?>
-    <script src="redirectScript.js"></script>
+    <script type="module">
+    import { switchPage } from '/redirectScript.js';
+
+    document.querySelectorAll('.sectorButton').forEach(button => {
+        button.addEventListener('click', switchPage);
+    });
+</script>
 </body>
 </html>

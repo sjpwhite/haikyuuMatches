@@ -13,26 +13,26 @@
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
             <h2 class="haikyuuFont">Characters</h2>
-            <div class="choiceContainer" id="presetChar">
+            <div data-url='/characters/preset_char.php' class="choiceContainer" id="presetChar">
                 <div class="choiceImage">
                     <img src="../src/images/presetimage.png" alt="preset image">
                 </div>
                 <p>PRESETS</P>
             </div>
             <p id="bothSet">OR</p>
-            <div class="choiceContainer" id="customChar">
+            <div data-url='/characters/custom_char.php'class="choiceContainer" id="customChar">
                 <div class="choiceImage">
                     <img src="../src/images/custom.jpg" alt="custom character image">
                 </div>
                 <p>CUSTOM</p>
             </div>
-            <div class="choiceContainer" id="builderChar">
+            <div data-url='/characters/char_builder.php' class="choiceContainer" id="builderChar">
                 <div class="choiceImage">
                     <img src="../src/images/charbuilder.jpg" alt="character builder image">
                 </div>
                 <p>CHARACTER</br>BUILDER</p>
             </div>
-            <div class="choiceContainer" id="infoChar">
+            <div data-url='/characters/char_info.php' class="choiceContainer" id="infoChar">
                 <div class="choiceImage">
                     <img src="../src/images/charinfo.jpg" alt="character info image">
                 </div>
@@ -43,6 +43,12 @@
     </main>
     <?php include '../includes/footer.php'; ?>
 
-    <script src='redirectScript.js'></script>
+    <script type="module">
+    import { switchPage } from '../redirectScript.js';
+
+    document.querySelectorAll('.choiceContainer').forEach(button => {
+        button.addEventListener('click', switchPage);
+    });
+</script>
 </body>
 </html>

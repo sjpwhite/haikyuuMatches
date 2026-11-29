@@ -90,7 +90,7 @@
                     </div>
                     <img class='arrows' id='leftArrow' src="../src/images/realarrow.png" alt="left arrow" hidden>
                     <button type="submit" id="submit" form="characterForm">SUBMIT</button>
-                    <button type="button" id="reset" hidden>RESET</button>
+                    <button type="reset" id="reset" form="characterForm" hidden>RESET</button>
                     <button type="button" id="random" hidden>RANDOMIZE</button>
                     <img class='arrows' id='rightArrow' src="../src/images/realarrow.png" alt="left arrow">
                 </div>
@@ -100,12 +100,12 @@
     <?php // include '../includes/footer.php'; ?>
 
     <script type="module">
-    import { switchPage } from '../redirectScript.js';
+    import { switchPage } from '../src/scripts/redirectScript.js';
 
     document.querySelectorAll('.choiceContainer').forEach(button => {
         button.addEventListener('click', switchPage);
     });
     </script>
-    <script src="../charbuilder.js"></script>
+    <script src="../src/scripts/charbuilder.js"></script>
 </body>
 </html>

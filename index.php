@@ -50,7 +50,7 @@
     </main>
     <?php include 'includes/footer.php'; ?>
     <script type="module">
-    import { switchPage } from '/redirectScript.js';
+    import { switchPage } from '/src/scripts/redirectScript.js';
 
     document.querySelectorAll('.sectorButton').forEach(button => {
         button.addEventListener('click', switchPage);

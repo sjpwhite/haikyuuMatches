@@ -1,32 +1,13 @@
 <?php
 
-$host = 'localhost';
-$dbname = 'haikyu';
-$username = 'artificial';
-$password = 'W0MpWoMp';
+require_once 'config.php';
 
 try {
-    $pdo = new PDO(
-        "mysql:host=$host;dbname=$dbname;charset=utf8mb4",
-        $username,
-        $password
-    );
+    $conn = new PDO("mysql:host=$hostname;dbname=$dbname;charset=utf8mb4", $username, $password);
 
-    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+    $conn->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
-    echo "DB Connection Successful";
-
+    echo "yay";
 } catch (PDOException $e) {
     die("Connection failed: " . $e->getMessage());
 }
-
-$team1 = $pdo->prepare("SELECT * FROM teams WHERE team_id = :id");
-
-$team1->execute();
-
-
-$team2->fetch();
-
-print_r($team2);
-
-?>

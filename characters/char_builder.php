@@ -24,7 +24,7 @@
                     <p id="statsLabel">STATS</p>
                     <div id="cardPhoto">
                         <label for="charImage" id="previewHolder">
-                            <img src="../src/images/char_image_placerholder.png" alt="character preview" id="imagePreview">
+                            <img src="../src/images/assets/char_image_placerholder.png" alt="character preview" id="imagePreview">
                         </label>
                         <input type="file" name="charImage" id="charImage" accept="image/*" form="characterForm" hidden>
                     </div>
@@ -88,11 +88,11 @@
                         <label for="stamina">Stamina</label>
                         <input type="number" name="stamina" id="stamina" form="characterForm" pattern="\d{1,2}" min=1 max=99 required>
                     </div>
-                    <img class='arrows' id='leftArrow' src="../src/images/realarrow.png" alt="left arrow" hidden>
+                    <img class='arrows' id='leftArrow' src="../src/images/assets/realarrow.png" alt="left arrow" hidden>
                     <button type="submit" id="submit" form="characterForm">SUBMIT</button>
                     <button type="reset" id="reset" form="characterForm" hidden>RESET</button>
                     <button type="button" id="random" hidden>RANDOMIZE</button>
-                    <img class='arrows' id='rightArrow' src="../src/images/realarrow.png" alt="left arrow">
+                    <img class='arrows' id='rightArrow' src="../src/images/assets/realarrow.png" alt="left arrow">
                 </div>
             </div>
         </section>

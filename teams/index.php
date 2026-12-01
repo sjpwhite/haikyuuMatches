@@ -15,26 +15,26 @@
             <h2 class="haikyuuFont">Teams</h2>
             <div data-url='/teams/preset_team.php' class="choiceContainer" id="presetTeam">
                 <div class="choiceImage">
-                    <img src="../src/images/presetteams.jpg" alt="preset image">
+                    <img src="../src/images/assets/presetteams.jpg" alt="preset image">
                 </div>
                 <p>PRESETS</P>
             </div>
             <p id="bothSet">OR</p>
             <div data-url='/teams/custom_team.php' class="choiceContainer" id="customTeam">
                 <div class="choiceImage">
-                    <img src="../src/images/customteam.jpg" alt="custom character image">
+                    <img src="../src/images/assets/customteam.jpg" alt="custom character image">
                 </div>
                 <p>CUSTOM</p>
             </div>
             <div data-url='/teams/team_builder.php' class="choiceContainer" id="builderTeam">
                 <div class="choiceImage">
-                    <img src="../src/images/teambuilder.jpeg" alt="character builder image">
+                    <img src="../src/images/assets/teambuilder.jpeg" alt="character builder image">
                 </div>
                 <p>TEAM BUILDER</p>
             </div>
             <div data-url='/teams/team_info.php' class="choiceContainer" id="infoTeam">
                 <div class="choiceImage">
-                    <img src="../src/images/teaminfo.jpg" alt="character info image">
+                    <img src="../src/images/assets/teaminfo.jpg" alt="character info image">
                 </div>
                 <p>TEAM INFO</p>
             </div>

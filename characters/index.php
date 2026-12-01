@@ -15,26 +15,26 @@
             <h2 class="haikyuuFont">Characters</h2>
             <div data-url='/characters/preset_char.php' class="choiceContainer" id="presetChar">
                 <div class="choiceImage">
-                    <img src="../src/images/presetimage.png" alt="preset image">
+                    <img src="../src/images/assets/presetimage.png" alt="preset image">
                 </div>
                 <p>PRESETS</P>
             </div>
             <p id="bothSet">OR</p>
             <div data-url='/characters/custom_char.php'class="choiceContainer" id="customChar">
                 <div class="choiceImage">
-                    <img src="../src/images/custom.jpg" alt="custom character image">
+                    <img src="../src/images/assets/custom.jpg" alt="custom character image">
                 </div>
                 <p>CUSTOM</p>
             </div>
             <div data-url='/characters/char_builder.php' class="choiceContainer" id="builderChar">
                 <div class="choiceImage">
-                    <img src="../src/images/charbuilder.jpg" alt="character builder image">
+                    <img src="../src/images/assets/charbuilder.jpg" alt="character builder image">
                 </div>
                 <p>CHARACTER</br>BUILDER</p>
             </div>
             <div data-url='/characters/char_info.php' class="choiceContainer" id="infoChar">
                 <div class="choiceImage">
-                    <img src="../src/images/charinfo.jpg" alt="character info image">
+                    <img src="../src/images/assets/charinfo.jpg" alt="character info image">
                 </div>
                 <p>CHARACTER</p>
                 <p>INFO</p>

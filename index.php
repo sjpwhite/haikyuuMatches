@@ -30,19 +30,19 @@
                 <div data-url='/characters' class="sectorButton" id="characters">
                     <p>CHARACTERS<p>
                     <div class="sectorImage">
-                        <img src="src/images/characterbanner.jpg">
+                        <img src="src/images/assets/characterbanner.jpg">
                     </div>
                 </div>
                 <div data-url='/teams' class="sectorButton" id="teams">
                     <p>TEAMS<p>
                     <div class="sectorImage">
-                        <img src="src/images/teambanner.jpeg">
+                        <img src="src/images/assets/teambanner.jpeg">
                     </div>
                 </div>
                 <div data-url='/matches' class="sectorButton" id="matches">
                     <p>MATCHUP<p>
                     <div class="sectorImage">
-                        <img src="src/images/matchbanner.jpg">
+                        <img src="src/images/assets/matchbanner.jpg">
                     </div>
                 </div>
             </section>

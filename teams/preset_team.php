@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../src/styles/components.css">
+    <link rel="stylesheet" href="../src/styles/teamlists.css">
     <title>Preset Teams</title>
 </head>
 <body>
@@ -11,6 +12,24 @@
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
+            <h2>PRESET TEAMS</h2>
+            <div id="teamOverview">
+
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
         </section>
     </main>
     <?php // include '../includes/footer.php'; ?>

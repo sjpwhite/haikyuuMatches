@@ -19,7 +19,7 @@
                 </div>
                 <p>PRESETS</P>
             </div>
-            <p id="bothSet">OR</p>
+            <p data-url='/teams/both_team.php' class='choiceContainer' id="bothSet">OR</p>
             <div data-url='/teams/custom_team.php' class="choiceContainer" id="customTeam">
                 <div class="choiceImage">
                     <img src="../src/images/assets/customteam.jpg" alt="custom character image">

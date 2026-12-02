@@ -16,18 +16,7 @@
     grid-area: 2 / 2 / 3 / 5;
 }
 
-#bothSet {
-    grid-area: 4 / 3 / 5 / 4;
-    align-self: center;
-    font-family: 'Dimitri', sans-serif;
-    font-size: 60px;
-    -webkit-text-stroke: 3px darkorange;
-    cursor: pointer;
-}
 
-#bothSet:hover {
-    opacity: 0.7;
-}
 
 .choiceContainer {
     position: relative;
@@ -45,6 +34,21 @@
 }
 
 .choiceContainer:hover {
+    opacity: 0.7;
+}
+
+#bothSet {
+    grid-area: 4 / 3 / 5 / 4;
+    border: none;
+    height: inherit;
+    align-self: center;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 60px;
+    -webkit-text-stroke: 3px darkorange;
+    cursor: pointer;
+}
+
+#bothSet:hover {
     opacity: 0.7;
 }
 

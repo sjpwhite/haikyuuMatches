@@ -9,7 +9,7 @@ error_reporting(E_ALL); ?>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../src/styles/components.css">
     <link rel="stylesheet" href="../src/styles/charlists.css">
-    <title>Custom Characters</title>
+    <title>Preset Characters</title>
 </head>
 <body>
     <?php include '../includes/header.php'; ?>
@@ -41,7 +41,7 @@ error_reporting(E_ALL); ?>
 
                     foreach($chars as $char) { ?>
                         <div class="charIcon" id="char<?php echo $char['char_id']; ?>" style="border: 5px solid <?php echo $char['color']; ?>" class="team<?php echo $char['team_id']; ?>">
-                            <img src="<?php echo $char['image']; ?>" alt="">
+                            <img src="../src/images/char_images/preset/<?php echo $char['image']; ?>" alt="">
                         </div>
                     <?php } ?>
                 </div>
@@ -81,7 +81,7 @@ error_reporting(E_ALL); ?>
                                 <p>SET: 99</p>
                                 <p>TEC: 99</p>
                                 <p>GAM: 99</p>
-                                <p>SER: 99</p>
+                                <p>SER: 98</p>
                             </div>
                         </div>
 
@@ -93,7 +93,7 @@ error_reporting(E_ALL); ?>
             </div>
         </section>
     </main>
-    <?php // include '../includes/footer.php'; ?>
+    <?php  include '../includes/footer.php'; ?>
 
     <script type="module">
     import { switchPage } from '../src/scripts/redirectScript.js';

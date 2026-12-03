@@ -52,13 +52,19 @@
     display: grid;
 }
 
-#playerSector6 {
+#playerSector0 {
     grid-area: 1 / 1 / 2 / 2;
-    position: relative;
+    z-index: 2;
 }
 
 #playerSector0 {
+    cursor: pointer;
+}
+
+#playerSector6 {
     grid-area: 1 / 1 / 2 / 2;
+    position: relative;
+    z-index: 1;
 }
 
 .playerIcon {
@@ -69,8 +75,8 @@
     justify-self: center;
     border-radius: 50%;
     outline: 3px solid black;
-        cursor: pointer;
 }
+
 
 #teamInfo {
     display: grid;
@@ -153,7 +159,6 @@
     display: grid;
     align-items: center;
     justify-content: start;
-    
 }
 
 
@@ -161,7 +166,13 @@
     font-weight: bolder;
     color: white;
     z-index: 1;
-    
+    width: 100%;
+    height: 100%;
+}
+
+#lastName, #liberoName {
+    cursor: pointer;
+    grid-area: 3 / 2 / 4 / 3;
 }
 
 .playerTitle {

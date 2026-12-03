@@ -4,7 +4,6 @@ const playerIcons = playerSections.children;
 const teamPlayers = document.getElementById("teamPlayers").children;
 
 const courtPlayers = document.getElementById("halfCourt").children;
-const courtLibero = courtPlayers[6];
 
 const teamOutline = document.getElementById("teamInfo");
 
@@ -21,16 +20,19 @@ const teamLeague = document.getElementById("teamLeague").children[0];
 const teamAuthor = document.getElementById("teamAuthor").children[0];
 
 
+const charStats = [
+    "power", "speed", "receive", "block",
+    "jump", "serve", "setting",
+    "technique", "game_sense"
+];
+
 
 export async function selectTeam(event) {
     const teamID = event.currentTarget.id
-    console.log(event.currentTarget.id);
     fetch(`http://127.0.0.1:8000/includes/getTEAMdata.php?team_id=${teamID}`)
     .then(response => response.json())
     .then(data => {
         const teamStats = data[0];
-
-        console.log(data);
 
         teamOutline.style.border = "25px solid " + teamStats['color'];
         teamBanner.style.backgroundColor = teamStats['color'];
@@ -43,10 +45,16 @@ export async function selectTeam(event) {
             'custom/';
         teamLogo.src += teamStats['logo'];
 
+
+
+
+
+
+
         let liberoFound = false;
         let captainFound = false;
         let courtIndex = 0;
-        let captainIndex = 0;
+        let captainIndex = 1;
 
         courtPlayers[6].children[0].src = '../src/images/char_images/';
         courtPlayers[6].children[0].src += (teamStats['author'] === 'Furudate') ?
@@ -56,6 +64,7 @@ export async function selectTeam(event) {
         for(let i = 0; i < 7; i++) {
             const playerIcon = courtPlayers[courtIndex].children[0];
             const playerName = teamPlayers[captainIndex].children[0];
+            const playerTitle = teamPlayers[captainIndex].children[1];
 
             teamPlayers[i].style.backgroundColor = teamStats['color'];
 
@@ -67,15 +76,20 @@ export async function selectTeam(event) {
             if (data[i]['position'] === 'Libero') {
                 courtPlayers[6].children[0].src += data[i]['image'];
                 teamPlayers[6].children[0].innerHTML = data[i]['name'];
-            } else {
+            } else if (data[i]['captain'] === 1) {
+                teamPlayers[0].children[0].innerHTML = data[i]['name'];
+                playerIcon.src += data[i]['image'];
+                courtIndex++
+            } 
+            else {
                 playerIcon.src += data[i]['image'];
                 playerName.innerHTML = data[i]['name'];
+                const newTitle = data[i]['position'].split(" ");
+                playerTitle.innerHTML = newTitle[0].toUpperCase();
                 courtIndex++
                 captainIndex++;
             }
             }
-
-
 
         teamLocation.innerHTML = teamStats['nation'] + ', ' + teamStats['location'];
 
@@ -85,20 +99,45 @@ export async function selectTeam(event) {
     })
 }
 
+let liberoHidden = true;
 
-export function courtSwitch(event) {
-    console.log("hi");
-    if (event.currentTarget.id === 'playerSector6') {
-        document.getElementById("player0").hidden = true;
-        console.log("0")
-        document.getElementById('player6').hidden = false;
+export function courtSwitch() {
+    const lastButton = document.getElementById('playerSector0').children[0];
+    const liberoButton = document.getElementById('playerSector6').children[0];
+
+    if (liberoHidden) {
+        liberoButton.hidden = false;
+        lastButton.hidden = true;
+        liberoHidden = false;
     } else {
-        document.getElementById("player6").hidden = true;
-        console.log("1")
-        document.getElementById('player0').hidden = false;
+        liberoButton.hidden = true;
+        lastButton.hidden = false;
+        liberoHidden = true;
     }
-}
+};
 
-export function nameSwitch(event) {
+export function nameSwitch() {
+    const liberoName = document.getElementById('liberoName');
+    const lib1 = liberoName.children[0];
+    const lib2 = liberoName.children[1];
 
-}
+    const lastName = document.getElementById('lastName');
+    const last1 = lastName.children[0];
+    const last2 = lastName.children[1];
+
+    if (event.currentTarget.id === 'liberoName') {
+        lib1.hidden = true;
+        lib2.hidden = true;
+
+        last1.hidden = false;
+        last2.hidden = false;
+    } else if (event.currentTarget.id === 'lastName') {
+        last1.hidden = true;
+        last2.hidden = true;
+
+        lib1.hidden = false;
+        lib2.hidden = false;
+    } else {
+        throw new Error("Something went WRONG!");
+    }
+};

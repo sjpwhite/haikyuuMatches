@@ -19,13 +19,9 @@
                         <div id="halfCourt">
                             <?php 
 
-                            for($i = 1; $i < 7; $i++) {
-                                ?><div class="playerIcon" style="#halfCourt div:nth-child(<?php echo $i; ?>) { grid-template-area: <?php echo $i; ?> }">
-                                
-                                    <img src="" alt="">
-                                
-                                
-                                
+                            for($i = 0; $i < 7; $i++) {?>
+                                <div id="playerSector<?php echo $i; ?>" class="playerSection">
+                                    <img <?php if ($i === 6) { echo "hidden";}; ?> id="player<?php echo $i; ?>" class="playerIcon" src="" alt="">
                                 </div>
                             <?php } ?>
                         </div>
@@ -45,12 +41,34 @@
                             <p>Roblox Volleyball League</p>
                         </div>
                         <div id="teamPlayers">
-                            <p>Fredaricodoomberry12</p>
-                            <p>Kourai</p>
-                            <p>MinecraftLover262</p>
-                            <p>mania_kz</p>
-                            <p>Thanhnam12</p>
-                            <p>motivcc</p>
+                            <div>
+                                <p id="captain" class="playerNames">Fredaricodoomberry12</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div>
+                                <p class="playerNames">Kourai</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div>
+                                <p class="playerNames">mania_kz</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div>
+                                <p class="playerNames">Thanhnam12</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div>
+                                <p class="playerNames">motivcc</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div id='lastName'>
+                                <p class="playerNames" id="thingname">MinecraftLover262</p>
+                                <p class="playerTitle">CAPTAIN</p>
+                            </div>
+                            <div id='liberoName'>
+                                <p hidden class="playerNames" id="libero">Libero</p>
+                                <p hidden class="playerTitle">LIBERO</p>
+                            </div>
                         </div>
                         <div id="teamAuthor">
                             <p>©Irrnok</p>
@@ -106,7 +124,7 @@
                                         <div class="leagueTeams">
                                             <?php foreach ($presetTeams as $presetTeam) { ?>
                                             <?php if ($presetTeam['league'] === $hLeague['league']) {?>
-                                                    <div class=""id="<?php echo str_replace(' ', '', strtolower($presetTeam['team_name']));?>">
+                                                    <div class="teamContainer"id="<?php echo $presetTeam['team_id'];?>">
 
                                                         <img class='teamIcon' style="border: 5px solid <?php echo $presetTeam['color'];?>;"
                                                         src="../src/images/team_images/preset/<?php echo str_replace(' ', '', strtolower($presetTeam['team_name']));?>.png"
@@ -154,7 +172,7 @@
                                         <div class="leagueTeams">
                                             <?php foreach ($customTeams as $customTeam) { ?>
                                             <?php if ($customTeam['league'] === $cLeague['league']) {?>
-                                                    <div class=""id="<?php echo str_replace(' ', '', strtolower($customTeam['team_name']));?>">
+                                                    <div class="teamContainer"id="<?php echo $customTeam['team_id'];?>">
 
                                                         <img class='teamIcon' style="border: 5px solid <?php echo $customTeam['color'];?>;"
                                                         src="../src/images/team_images/custom/<?php echo str_replace(' ', '', strtolower($customTeam['team_name']));?>.png"
@@ -174,10 +192,21 @@
 
     <script type="module">
     import { switchPage } from '../src/scripts/redirectScript.js';
+    import { selectTeam } from '../src/scripts/select_team.js';
 
-    document.querySelectorAll('.choiceContainer').forEach(button => {
-        button.addEventListener('click', switchPage);
+    import { courtSwitch } from '../src/scripts/select_team.js';
+    import { nameSwitch } from '../src/scripts/select_team.js';
+
+    document.querySelectorAll('.teamContainer').forEach(button => {
+        button.addEventListener('click', selectTeam);
     });
+
+    document.getElementById('playerSector0').addEventListener('click', courtSwitch);
+    document.getElementById('playerSector6').addEventListener('click', courtSwitch);
+
+
+    document.getElementById('lastName').addEventListener('click', nameSwitch);
+    document.getElementById('liberoName').addEventListener('click', nameSwitch);
     </script>
 </body>
 </html>

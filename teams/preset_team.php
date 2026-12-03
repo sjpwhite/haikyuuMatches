@@ -62,12 +62,12 @@
                                 <p class="playerTitle">CAPTAIN</p>
                             </div>
                             <div id='lastName'>
-                                <p class="playerNames">MinecraftLover262</p>
+                                <p class="playerNames" id="thingname">MinecraftLover262</p>
                                 <p class="playerTitle">CAPTAIN</p>
                             </div>
                             <div id='liberoName'>
                                 <p hidden class="playerNames" id="libero">Libero</p>
-                                <p hidden class="playerTitle">Libero</p>
+                                <p hidden class="playerTitle">LIBERO</p>
                             </div>
                         </div>
                         <div id="teamAuthor">
@@ -145,6 +145,7 @@
     <script type="module">
     import { switchPage } from '../src/scripts/redirectScript.js';
     import { selectTeam } from '../src/scripts/select_team.js';
+
     import { courtSwitch } from '../src/scripts/select_team.js';
     import { nameSwitch } from '../src/scripts/select_team.js';
 
@@ -154,6 +155,7 @@
 
     document.getElementById('playerSector0').addEventListener('click', courtSwitch);
     document.getElementById('playerSector6').addEventListener('click', courtSwitch);
+
 
     document.getElementById('lastName').addEventListener('click', nameSwitch);
     document.getElementById('liberoName').addEventListener('click', nameSwitch);

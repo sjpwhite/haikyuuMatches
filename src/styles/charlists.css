@@ -118,18 +118,28 @@
     border: 5px darkorange solid;
     border-radius: 25px;
 
+    outline: white 3px solid;
+
     object-fit: cover;
     align-self: center;
     justify-self: center;
 }
 #chardTop p {
-    font-size: 30px;
+    font-size: 35px;
     align-self: center;
+}
+
+#chardTop p:nth-child(2) {
+    font-size: 50px;
+}
+
+#chardTop p:nth-child(5) {
+    font-size: 27px;
 }
 
 #chardTeam {
     grid-area: 3 / 1 / 4 / 2;
-    font-size: 30px;
+    font-size: 40px;
     align-self: center;
     width: 50%;
     justify-self: center;

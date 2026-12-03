@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="../src/styles/components.css">
     <link rel="stylesheet" href="../src/styles/teamlists.css">
-    <title>Preset Teams</title>
+    <title>All Teams</title>
 </head>
 <body>
     <?php include '../includes/header.php'; ?>
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
-            <h2 id="pageTitle">PRESET TEAMS</h2>
+            <h2 id="pageTitle">ALL TEAMS</h2>
             <div id="teamOverview">
                 <div id="teamViewer">
                     <div id="teamCourt">
@@ -116,6 +116,7 @@
                                     </div>
                                 <?php } ?>
                             </div>
+                            <div id="customTeams"><p>CUSTOM</p></div>
                             <div id="customLeagues">
                                 <?php
 

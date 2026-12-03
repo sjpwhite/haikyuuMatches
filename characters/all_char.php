@@ -40,7 +40,7 @@ error_reporting(E_ALL); ?>
                     $chars = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
                     foreach($chars as $char) { ?>
-                        <div class="charIcon" id="char<?php echo $char['char_id']; ?>" style="border: 5px solid <?php echo $char['color']; ?>" class="team<?php echo $char['team_id']; ?>">
+                        <div class="charIcon" id="<?php echo $char['char_id']; ?>" style="border: 5px solid <?php echo $char['color']; ?>">
                             <img src="../src/images/char_images/<?php if($char['author'] === 'Furudate') {
                                 echo 'preset/' . $char['image'];
                             } else {
@@ -77,15 +77,15 @@ error_reporting(E_ALL); ?>
 
                         <div id="chardBottom">
                             <div>
-                                <p>PWR: 99</p>
-                                <p>SPE: 99</p>
-                                <p>JUM: 99</p>
-                                <p>REC: 99</p>
-                                <p>BLO: 99</p>
-                                <p>SET: 99</p>
-                                <p>TEC: 99</p>
-                                <p>GAM: 99</p>
-                                <p>SER: 99</p>
+                                <p id="power">PWR: 99</p>
+                                <p id="speed">SPE: 99</p>
+                                <p id="jump">JUM: 99</p>
+                                <p id="receive">REC: 99</p>
+                                <p id="block">BLO: 99</p>
+                                <p id="setting">SET: 99</p>
+                                <p id="technique">TEC: 99</p>
+                                <p id="game_sense">GAM: 99</p>
+                                <p id="serve">SER: 98</p>
                             </div>
                         </div>
 
@@ -101,6 +101,7 @@ error_reporting(E_ALL); ?>
 
     <script type="module">
     import { switchPage } from '../src/scripts/redirectScript.js';
+    import { selectChar } from '../src/scripts/select_char.js';
 
     document.querySelectorAll('.charIcon').forEach(button => {
         button.addEventListener('click', selectChar);

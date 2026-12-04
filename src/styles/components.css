@@ -20,19 +20,67 @@
     border: 5px black solid;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
+    background-color: #ef863d;
+    display: grid;
 }
 
 #header h1 {
-    background-color: #ef863d;
     color: #f3f0ee;
     -webkit-text-stroke: 2px black;
     letter-spacing: 1px;
     font-size: 80px;
     cursor: pointer;
+    width: fit-content;
+    justify-self: center;
+    user-select: none;
 }
 
 #header h1:hover {
     opacity: 0.7;
+}
+
+#navigation {
+    position: absolute;
+    top: 2.2%;
+    right: 2%;
+}
+
+#menuButton {
+    width: 50px;
+    height: 50px;
+    border: 5px solid white;
+    background-color: white;
+    outline: 5px black solid;
+    border-radius: 17px;
+    cursor: pointer;
+}
+
+#menuButton img {
+    width: 90%;
+    height: 90%;
+    object-fit:cover;
+    filter: invert();
+    rotate: calc(90deg);
+}
+
+#menuList {
+    width: 200px;
+    height: 90px;
+    background-color: #F8F8FF;
+    position: absolute;
+    right: 10%;
+    top: 75px;
+    display: none;
+}
+
+#menuList p {
+    background-color: #007FFF;
+    color: #353839;
+    align-self: center;
+    justify-self: center;
+    width: 80%;
+    cursor:pointer;
+    user-select: none;
 }
 
 body {

@@ -19,11 +19,10 @@ const teamLeague = document.getElementById("teamLeague").children[0];
 
 const teamAuthor = document.getElementById("teamAuthor").children[0];
 
-
-const charStats = [
+const playerStats = [
     "power", "speed", "receive", "block",
     "jump", "serve", "setting",
-    "technique", "game_sense"
+    "technique", "game_sense", "stamina"
 ];
 
 
@@ -40,13 +39,14 @@ export async function selectTeam(event) {
         teamBanner.children[0].innerHTML = teamStats['team_name'];
         
         teamLogo.src = '../src/images/team_images/';
-        teamLogo.src += (teamStats['author'] === 'Furudate') ?
+        teamLogo.src += (teamStats['author_id'] === 2) ?
             'preset/' :
             'custom/';
         teamLogo.src += teamStats['logo'];
 
-
-
+        let teamScore = 0;
+        let playerScore = 0;
+        let playerAverages = [];
 
 
 
@@ -57,11 +57,27 @@ export async function selectTeam(event) {
         let captainIndex = 1;
 
         courtPlayers[6].children[0].src = '../src/images/char_images/';
-        courtPlayers[6].children[0].src += (teamStats['author'] === 'Furudate') ?
+        courtPlayers[6].children[0].src += (teamStats['author_id'] === 2) ?
             'preset/' :
             'custom/';
 
         for(let i = 0; i < 7; i++) {
+
+            playerStats.forEach(stat => {
+                playerScore += data[i][stat];
+            });
+            
+            if(data[i]['position'] === 'Libero') {
+                playerScore -= 4;
+                playerScore /= 6;
+                playerAverages.push(playerScore);
+            } else {
+                playerScore /= 10;
+                playerAverages.push(playerScore);
+            }
+
+            playerScore = 0;
+
             const playerIcon = courtPlayers[courtIndex].children[0];
             const playerName = teamPlayers[captainIndex].children[0];
             const playerTitle = teamPlayers[captainIndex].children[1];
@@ -69,7 +85,7 @@ export async function selectTeam(event) {
             teamPlayers[i].style.backgroundColor = teamStats['color'];
 
             playerIcon.src = '../src/images/char_images/';
-            playerIcon.src += (teamStats['author'] === 'Furudate') ?
+            playerIcon.src += (teamStats['author_id'] === 2) ?
                 'preset/' :
                 'custom/';
 
@@ -91,11 +107,19 @@ export async function selectTeam(event) {
             }
             }
 
+        playerAverages.forEach(score => {
+            teamScore += score;
+        });
+
+        teamScore /= 7;
+
+        teamRating.innerHTML = teamScore.toFixed(1).toString();
+
         teamLocation.innerHTML = teamStats['nation'] + ', ' + teamStats['location'];
 
         teamLeague.innerHTML = teamStats['league'];
 
-        teamAuthor.innerHTML = "©" + teamStats['author'];
+        teamAuthor.innerHTML = "©" + teamStats['author_id'];
     })
 }
 

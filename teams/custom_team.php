@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../includes/get_session.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +11,10 @@
     <title>Preset Teams</title>
 </head>
 <body>
-    <?php include '../includes/header.php'; ?>
+    <nav>
+            <?php include '../includes/header.php'; 
+          include '../includes/account_button.php'; ?>
+    </nav>
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
@@ -95,7 +101,7 @@
                                 $customLeagueStatement = $pdo->prepare(
                                     "SELECT league
                                     FROM teams 
-                                    WHERE author != 'Furudate'
+                                    WHERE author_id != 2
                                     GROUP BY league;");
 
                                 $customLeagueStatement->execute();
@@ -110,7 +116,7 @@
                                     color,
                                     logo
                                     FROM teams
-                                    WHERE author != 'Furudate'
+                                    WHERE author_id != 2
                                     ORDER BY team_id;"
                                 );
 

@@ -1,0 +1,43 @@
+@font-face {
+    font-family: "Dimitri";
+    src: url("../fonts/DIMITRI_.TTF") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+#pageTitle {
+    margin-top: 150px;
+    margin-bottom: 100px;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 120px;
+    -webkit-text-stroke: 3px orange;
+}
+
+#infoSection {
+    height: 2000px;
+    display: grid;
+    grid: 50% 50% / 100%;
+}
+
+#viewerSection, #builderSection {
+    width: 80%;
+    height: 80%;
+    display: grid;
+    justify-self: center;
+    background-color: lightslategray
+}
+
+#viewerSection h1, #builderSection h1 {
+    color: black;
+    font-family: 'Dimitri';
+    font-size: 50px;
+    -webkit-text-stroke: 3px orange;
+    align-self: center;
+}
+
+#viewerSection {
+}
+
+#builderSection {
+
+}

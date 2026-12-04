@@ -1,6 +1,12 @@
 <?php ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
-error_reporting(E_ALL); ?>
+error_reporting(E_ALL); 
+
+
+require_once __DIR__ . '/../includes/get_session.php';
+
+
+?>
 
 <!DOCTYPE html>
 <html lang="en">
@@ -12,7 +18,10 @@ error_reporting(E_ALL); ?>
     <title>Custom Characters</title>
 </head>
 <body>
-    <?php include '../includes/header.php'; ?>
+    <nav>
+            <?php include '../includes/header.php'; 
+          include '../includes/account_button.php'; ?>
+    </nav>
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
@@ -28,7 +37,7 @@ error_reporting(E_ALL); ?>
                         characters.char_id,
                         team_characters.team_id,
                         teams.color,
-                        characters.author
+                        characters.author_id
                         FROM characters 
                         JOIN team_characters
                         ON characters.char_id = team_characters.char_id
@@ -41,7 +50,7 @@ error_reporting(E_ALL); ?>
 
                     foreach($chars as $char) { ?>
                         <div class="charIcon" id="<?php echo $char['char_id']; ?>" style="border: 5px solid <?php echo $char['color']; ?>">
-                            <img src="../src/images/char_images/<?php if($char['author'] === 'Furudate') {
+                            <img src="../src/images/char_images/<?php if($char['author_id'] === 2) {
                                 echo 'preset/' . $char['image'];
                             } else {
                                 echo 'custom/' . $char['image'];

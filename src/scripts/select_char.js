@@ -43,7 +43,7 @@ export async function selectChar(event) {
         charHeight.innerHTML = data['height'] + 'cm';
 
         charImage.src = "../src/images/char_images/"
-        charImage.src += (data['author'] === 'Furudate') ? 
+        charImage.src += (data['author_id'] === 2) ? 
             "preset/" :
             "custom/";
         charImage.src += data['image'];

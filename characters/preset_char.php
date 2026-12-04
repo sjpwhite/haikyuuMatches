@@ -1,7 +1,10 @@
 <?php ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
-error_reporting(E_ALL); ?>
+error_reporting(E_ALL); 
 
+require_once __DIR__ . '/../includes/get_session.php';
+
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,7 +15,10 @@ error_reporting(E_ALL); ?>
     <title>Preset Characters</title>
 </head>
 <body>
-    <?php include '../includes/header.php'; ?>
+    <nav>
+            <?php include '../includes/header.php'; 
+          include '../includes/account_button.php'; ?>
+    </nav>
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">
@@ -33,7 +39,7 @@ error_reporting(E_ALL); ?>
                         ON characters.char_id = team_characters.char_id
                         JOIN teams
                         ON team_characters.team_id = teams.team_id
-                        WHERE characters.author = 'Furudate'
+                        WHERE characters.author_id = 2
                         ORDER BY characters.char_id");
                     $stmt->execute();
 

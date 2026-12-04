@@ -1,3 +1,6 @@
+<?php
+require_once __DIR__ . '/../includes/get_session.php';
+?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +11,8 @@
     <title>Characters</title>
 </head>
 <body>
-    <?php include '../includes/header.php'; ?>
+    <?php include '../includes/header.php'; 
+          include '../includes/account_button.php'; ?>
     <main>
         <?php include '../includes/side-bars.php'; ?>
         <section id="mainContent">

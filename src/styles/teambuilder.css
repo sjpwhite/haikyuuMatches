@@ -1,0 +1,93 @@
+@font-face {
+    font-family: "Dimitri";
+    src: url("../fonts/DIMITRI_.TTF") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+#mainContent h1 {
+    margin-top: 150px;
+    font-size: 120px;
+    -webkit-text-stroke: 3px orange;
+    font-family: 'Dimitri', sans-serif;
+}
+
+#teamCourt {
+    margin-top: 150px;
+    display: grid;
+    height: 900px;
+    width: 100%;
+    grid: 10% 70% 20% / 15% 70% 15%;
+}
+
+#mainCourt {
+    grid-area: 2 / 2 / 3 / 3;
+    background-color: #6B9BB0;
+    width: 80%;
+    height: 95%;
+    align-self: center;
+    justify-self: center;
+    border: 3px white solid;
+    border-radius: 15px;
+    display: grid;
+    grid: 50% 50% / repeat(3, 1fr);
+}
+
+#liberoPosition {
+    grid-area: 3 / 2 / 4 / 3;
+    background-color: #6B9BB0;
+    width: 20%;
+    justify-self: center;
+    border: 3px white solid;
+    border-radius: 25px;
+    grid: 100% / 100%;
+    right: 30%;
+    position: relative;
+}
+
+.playerSector {
+    display: grid;
+}
+
+.playerIcon {
+    align-self: center;
+    justify-self: center;
+    width: 60%;
+    height: 60%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    outline: 3px solid black;
+}
+
+#liberoIcon {
+    width: 70%;
+    height: 80%;
+}
+
+#teamSubmit {
+    grid-area: 3 / 2 / 4 / 3;
+    width: 20%;
+    height: 50%;
+    justify-self: center;
+    align-self: center;
+    border-radius: 25px;
+    background-color:blanchedalmond;
+    font-family: 'Dimitri', sans-serif;
+    font-size: 35px;
+    border: 5px solid orange;
+    cursor: pointer;
+}
+
+#characterPicker {
+    margin-top: 100px;
+
+    height: 800px;
+    display: grid;
+    grid: 100% / 22.5% 55% 22.5%;
+}
+
+#charList {
+    grid-area: 1 / 2 / 2 / 3 !important;
+}
+

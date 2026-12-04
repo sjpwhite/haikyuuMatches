@@ -7,10 +7,8 @@ $teamID = $_GET['team_id'];
 $stmt = $pdo->prepare(
     "SELECT teams.*,
     team_characters.char_id,
-    characters.image,
     team_characters.captain,
-    characters.position,
-    characters.name
+    characters.*
     FROM teams
     JOIN team_characters
     ON teams.team_id = team_characters.team_id
